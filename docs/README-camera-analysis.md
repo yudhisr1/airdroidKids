@@ -7,7 +7,7 @@ Dokumen ini menjadi pintu masuk untuk mempelajari hasil pemeriksaan APK yang diu
 1. [Inventaris komponen kamera](camera-apk-inventory.md) — CameraX, WebRTC, resource kamera, dan batas kesimpulan awal.
 2. [Pemindaian kamera lanjutan](camera-apk-deep-scan.md) — implementasi Camera1/2/X, event, lifecycle, dan library native.
 3. [Analisis kualitas video](camera-video-quality-analysis.md) — petunjuk awal bitrate, FPS, resolusi, codec, dan encoder.
-4. [Analisis mendalam kualitas video](camera-video-quality-deep-analysis.md) — string/simbol yang diperiksa langsung per DEX, dukungan encoder, adaptasi kualitas, statistik, dan hal yang belum terbukti.\n5. [Panduan belajar pipeline video](camera-video-learning-guide.md) — diagram alur umum, glosarium, cara membaca metrik, dan rencana pengujian.
+4. [Analisis mendalam kualitas video](camera-video-quality-deep-analysis.md) — string/simbol yang diperiksa langsung per DEX, dukungan encoder, adaptasi kualitas, statistik, dan hal yang belum terbukti.\n5. [Panduan belajar pipeline video](camera-video-learning-guide.md) — diagram alur umum, glosarium, cara membaca metrik, dan rencana pengujian.\n6. [Pemetaan kelas dan metode APK](camera-apk-callsite-mapping.md) — metadata kelas CameraX/WebRTC, kontrol capture, encoder hardware, event kamera aplikasi, dan batas call-flow.
 
 ## Identitas APK yang diperiksa
 
