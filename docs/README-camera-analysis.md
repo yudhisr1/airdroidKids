@@ -7,7 +7,7 @@ Dokumen ini menjadi pintu masuk untuk mempelajari hasil pemeriksaan APK yang diu
 1. [Inventaris komponen kamera](camera-apk-inventory.md) — CameraX, WebRTC, resource kamera, dan batas kesimpulan awal.
 2. [Pemindaian kamera lanjutan](camera-apk-deep-scan.md) — implementasi Camera1/2/X, event, lifecycle, dan library native.
 3. [Analisis kualitas video](camera-video-quality-analysis.md) — petunjuk awal bitrate, FPS, resolusi, codec, dan encoder.
-4. [Analisis mendalam kualitas video](camera-video-quality-deep-analysis.md) — string/simbol yang diperiksa langsung per DEX, dukungan encoder, adaptasi kualitas, statistik, dan hal yang belum terbukti.
+4. [Analisis mendalam kualitas video](camera-video-quality-deep-analysis.md) — string/simbol yang diperiksa langsung per DEX, dukungan encoder, adaptasi kualitas, statistik, dan hal yang belum terbukti.\n5. [Panduan belajar pipeline video](camera-video-learning-guide.md) — diagram alur umum, glosarium, cara membaca metrik, dan rencana pengujian.
 
 ## Identitas APK yang diperiksa
 
@@ -27,6 +27,6 @@ Jangan menyalin kode sumber, bytecode, library proprietary, kredensial, endpoint
 
 - [x] Inventaris dependensi CameraX dan WebRTC.
 - [x] Inventaris indikator capture dan switch kamera.
-- [x] Inventaris indikator bitrate, FPS, resolusi, codec, encoder, dan statistik.
+- [x] Inventaris indikator bitrate, FPS, resolusi, codec, encoder, dan statistik.\n- [x] Susun panduan belajar dan rencana pengujian berdasarkan temuan yang tersedia.
 - [ ] Telusuri call-site aplikasi untuk memastikan konfigurasi remote camera yang benar-benar digunakan.
 - [ ] Validasi dengan pengamatan runtime yang sah pada perangkat uji.
