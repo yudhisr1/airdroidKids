@@ -1,1 +1,2 @@
-
+UJI AKSES TULIS GITHUB
+File ini diperbarui oleh ChatGPT atas izin pemilik repo untuk membuktikan bahwa akses tulis dan commit berfungsi.
